@@ -1,0 +1,10 @@
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Calculator.csproj.AssemblyReference.cache
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Calculator.csproj.GenerateResource.cache
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+H:\c#\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\Calculator.Calculator.resources
