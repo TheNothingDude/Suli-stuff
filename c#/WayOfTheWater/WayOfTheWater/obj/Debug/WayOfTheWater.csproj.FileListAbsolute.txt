@@ -1,0 +1,10 @@
+H:\c#\WayOfTheWater\WayOfTheWater\bin\Debug\WayOfTheWater.exe.config
+H:\c#\WayOfTheWater\WayOfTheWater\bin\Debug\WayOfTheWater.exe
+H:\c#\WayOfTheWater\WayOfTheWater\bin\Debug\WayOfTheWater.pdb
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.csproj.AssemblyReference.cache
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.Form1.resources
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.Properties.Resources.resources
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.csproj.GenerateResource.cache
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.csproj.CoreCompileInputs.cache
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.exe
+H:\c#\WayOfTheWater\WayOfTheWater\obj\Debug\WayOfTheWater.pdb

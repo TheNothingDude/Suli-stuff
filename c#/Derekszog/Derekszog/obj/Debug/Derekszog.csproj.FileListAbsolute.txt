@@ -1,0 +1,10 @@
+H:\c#\Derekszog\Derekszog\bin\Debug\Derekszog.exe.config
+H:\c#\Derekszog\Derekszog\bin\Debug\Derekszog.exe
+H:\c#\Derekszog\Derekszog\bin\Debug\Derekszog.pdb
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.csproj.AssemblyReference.cache
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.Form1.resources
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.Properties.Resources.resources
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.csproj.GenerateResource.cache
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.csproj.CoreCompileInputs.cache
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.exe
+H:\c#\Derekszog\Derekszog\obj\Debug\Derekszog.pdb

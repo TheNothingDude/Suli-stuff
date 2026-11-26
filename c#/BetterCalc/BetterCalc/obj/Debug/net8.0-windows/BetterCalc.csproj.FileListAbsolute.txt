@@ -1,0 +1,17 @@
+H:\c#\BetterCalc\BetterCalc\bin\Debug\net8.0-windows\BetterCalc.exe
+H:\c#\BetterCalc\BetterCalc\bin\Debug\net8.0-windows\BetterCalc.deps.json
+H:\c#\BetterCalc\BetterCalc\bin\Debug\net8.0-windows\BetterCalc.runtimeconfig.json
+H:\c#\BetterCalc\BetterCalc\bin\Debug\net8.0-windows\BetterCalc.dll
+H:\c#\BetterCalc\BetterCalc\bin\Debug\net8.0-windows\BetterCalc.pdb
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.Form1.resources
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.csproj.GenerateResource.cache
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.GeneratedMSBuildEditorConfig.editorconfig
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.AssemblyInfoInputs.cache
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.AssemblyInfo.cs
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.csproj.CoreCompileInputs.cache
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.sourcelink.json
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.dll
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\refint\BetterCalc.dll
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.pdb
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\BetterCalc.genruntimeconfig.cache
+H:\c#\BetterCalc\BetterCalc\obj\Debug\net8.0-windows\ref\BetterCalc.dll
