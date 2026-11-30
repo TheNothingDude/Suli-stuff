@@ -93,6 +93,7 @@ namespace BetterCalc
                 ops.Add(new Operations(operatorChar, a, b));
                 return;
             }
+<<<<<<< HEAD
             if (!double.TryParse(tokens[1], out double result))
             {
                 op = tokens[1][0];
@@ -104,6 +105,8 @@ namespace BetterCalc
                 a = (double)ops[ops.Count - 2].Calculate();
                 ops.Add(new Operations(op, a, b));
             }
+=======
+>>>>>>> a7eec9d0b82b581d7b031f205b571b0a29f894f3
             op = tokens[0][0];
             b = double.Parse(tokens[1]);
             a = (double)ops[ops.Count - 1].Calculate();

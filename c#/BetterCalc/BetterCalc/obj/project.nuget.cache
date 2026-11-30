@@ -1,8 +1,20 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "Yd5jTlEc1iM=",
   "success": true,
   "projectFilePath": "H:\\c#\\BetterCalc\\BetterCalc\\BetterCalc.csproj",
   "expectedPackageFiles": [],
+=======
+  "dgSpecHash": "xvz3tVEKvSE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Helium\\Suli-Stuff\\BetterCalc\\BetterCalc\\BetterCalc.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Helium\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Helium\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Helium\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\Helium\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.23\\microsoft.netcore.app.host.win-x64.9.0.23.nupkg.sha512"
+  ],
+>>>>>>> a7eec9d0b82b581d7b031f205b571b0a29f894f3
   "logs": []
 }
