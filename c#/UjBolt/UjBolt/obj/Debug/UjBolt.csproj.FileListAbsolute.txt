@@ -1,0 +1,10 @@
+H:\c#\UjBolt\UjBolt\bin\Debug\UjBolt.exe.config
+H:\c#\UjBolt\UjBolt\bin\Debug\UjBolt.exe
+H:\c#\UjBolt\UjBolt\bin\Debug\UjBolt.pdb
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.csproj.AssemblyReference.cache
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.Properties.Resources.resources
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.csproj.GenerateResource.cache
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.csproj.CoreCompileInputs.cache
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.exe
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.pdb
+H:\c#\UjBolt\UjBolt\obj\Debug\UjBolt.Form1.resources
