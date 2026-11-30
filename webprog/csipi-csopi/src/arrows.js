@@ -11,6 +11,9 @@ const apiCsomagValasz = {
 };
 
 class CsomagKezelo {
+  _csomagok;
+  _futarszolg;
+  _ok;
   constructor({ ok, data: { futarszolgalat, csomagok } }) {
     if (
       ok != true ||
@@ -20,8 +23,26 @@ class CsomagKezelo {
     ) {
       throw new Error("not the right types");
     }
+    this._ok = ok;
+    this._futarszolg = futarszolgalat;
+    this._csomagok = csomagok;
   }
   collectExpress = () => {
-    csomagok.filter(({ expressz }) => expressz);
+    return this._csomagok.filter(({ expressz }) => expressz);
   };
+  getValue = (id) => {
+    return this._csomagok.find(({ azon }) => azon === id).ar;
+  };
+  getSum = () => {
+    return this._csomagok.reduce((acc, { ar }) => acc + ar, 0);
+  };
+
+  getData() {
+    return `${this.collectExpress()}, ${this.getSum()}, ${this.getValue("CS-102")}`;
+  }
 }
+
+const cs = new CsomagKezelo(apiCsomagValasz);
+console.log(cs.getValue("CS-101"));
+console.log(cs.collectExpress());
+console.log(cs.getData());
