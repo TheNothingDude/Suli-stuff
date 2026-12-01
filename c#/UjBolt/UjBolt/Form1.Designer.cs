@@ -119,6 +119,8 @@
             this.label100db = new System.Windows.Forms.Label();
             this.label51 = new System.Windows.Forms.Label();
             this.label20kdb = new System.Windows.Forms.Label();
+            this.panelCount = new System.Windows.Forms.Panel();
+            this.panelCount.SuspendLayout();
             this.SuspendLayout();
             // 
             // label3
@@ -129,7 +131,6 @@
             this.label3.Size = new System.Drawing.Size(113, 22);
             this.label3.TabIndex = 0;
             this.label3.Text = "Kenyer (1kg)";
-            this.label3.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
             // 
@@ -554,7 +555,6 @@
             this.label27.Size = new System.Drawing.Size(170, 22);
             this.label27.TabIndex = 126;
             this.label27.Text = "Trappista sajt (1 kg)";
-            this.label27.Click += new System.EventHandler(this.label27_Click);
             // 
             // button19
             // 
@@ -850,10 +850,11 @@
             // label10kdb
             // 
             this.label10kdb.AutoSize = true;
-            this.label10kdb.Location = new System.Drawing.Point(519, 112);
+            this.label10kdb.Location = new System.Drawing.Point(29, 39);
             this.label10kdb.Name = "label10kdb";
             this.label10kdb.Size = new System.Drawing.Size(45, 22);
-            this.label10kdb.TabIndex = 1001;
+            this.label10kdb.TabIndex = 1003;
+            this.label10kdb.Tag = "qtys";
             this.label10kdb.Text = "0 db";
             // 
             // label47
@@ -877,10 +878,11 @@
             // label1kdb
             // 
             this.label1kdb.AutoSize = true;
-            this.label1kdb.Location = new System.Drawing.Point(519, 223);
+            this.label1kdb.Location = new System.Drawing.Point(29, 150);
             this.label1kdb.Name = "label1kdb";
             this.label1kdb.Size = new System.Drawing.Size(45, 22);
-            this.label1kdb.TabIndex = 1003;
+            this.label1kdb.TabIndex = 1006;
+            this.label1kdb.Tag = "qtys";
             this.label1kdb.Text = "0 db";
             // 
             // label50
@@ -895,10 +897,11 @@
             // label5kdb
             // 
             this.label5kdb.AutoSize = true;
-            this.label5kdb.Location = new System.Drawing.Point(519, 148);
+            this.label5kdb.Location = new System.Drawing.Point(29, 75);
             this.label5kdb.Name = "label5kdb";
             this.label5kdb.Size = new System.Drawing.Size(45, 22);
-            this.label5kdb.TabIndex = 1005;
+            this.label5kdb.TabIndex = 1004;
+            this.label5kdb.Tag = "qtys";
             this.label5kdb.Text = "0 db";
             // 
             // label52
@@ -913,10 +916,11 @@
             // label2kdb
             // 
             this.label2kdb.AutoSize = true;
-            this.label2kdb.Location = new System.Drawing.Point(519, 184);
+            this.label2kdb.Location = new System.Drawing.Point(29, 111);
             this.label2kdb.Name = "label2kdb";
             this.label2kdb.Size = new System.Drawing.Size(45, 22);
-            this.label2kdb.TabIndex = 1007;
+            this.label2kdb.TabIndex = 1005;
+            this.label2kdb.Tag = "qtys";
             this.label2kdb.Text = "0 db";
             // 
             // label46
@@ -931,10 +935,11 @@
             // label500db
             // 
             this.label500db.AutoSize = true;
-            this.label500db.Location = new System.Drawing.Point(519, 254);
+            this.label500db.Location = new System.Drawing.Point(29, 181);
             this.label500db.Name = "label500db";
             this.label500db.Size = new System.Drawing.Size(45, 22);
-            this.label500db.TabIndex = 1009;
+            this.label500db.TabIndex = 1007;
+            this.label500db.Tag = "qtys";
             this.label500db.Text = "0 db";
             // 
             // label49
@@ -949,10 +954,11 @@
             // label100db
             // 
             this.label100db.AutoSize = true;
-            this.label100db.Location = new System.Drawing.Point(519, 287);
+            this.label100db.Location = new System.Drawing.Point(29, 214);
             this.label100db.Name = "label100db";
             this.label100db.Size = new System.Drawing.Size(45, 22);
-            this.label100db.TabIndex = 1011;
+            this.label100db.TabIndex = 1008;
+            this.label100db.Tag = "qtys";
             this.label100db.Text = "0 db";
             // 
             // label51
@@ -967,31 +973,40 @@
             // label20kdb
             // 
             this.label20kdb.AutoSize = true;
-            this.label20kdb.Location = new System.Drawing.Point(519, 80);
+            this.label20kdb.Location = new System.Drawing.Point(29, 7);
             this.label20kdb.Name = "label20kdb";
             this.label20kdb.Size = new System.Drawing.Size(45, 22);
-            this.label20kdb.TabIndex = 1013;
+            this.label20kdb.TabIndex = 1002;
+            this.label20kdb.Tag = "qtys";
             this.label20kdb.Text = "0 db";
+            // 
+            // panelCount
+            // 
+            this.panelCount.Controls.Add(this.label20kdb);
+            this.panelCount.Controls.Add(this.label10kdb);
+            this.panelCount.Controls.Add(this.label1kdb);
+            this.panelCount.Controls.Add(this.label5kdb);
+            this.panelCount.Controls.Add(this.label100db);
+            this.panelCount.Controls.Add(this.label2kdb);
+            this.panelCount.Controls.Add(this.label500db);
+            this.panelCount.Location = new System.Drawing.Point(502, 73);
+            this.panelCount.Name = "panelCount";
+            this.panelCount.Size = new System.Drawing.Size(102, 249);
+            this.panelCount.TabIndex = 1015;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 22F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(747, 634);
+            this.Controls.Add(this.panelCount);
             this.Controls.Add(this.label51);
-            this.Controls.Add(this.label20kdb);
             this.Controls.Add(this.label49);
-            this.Controls.Add(this.label100db);
             this.Controls.Add(this.label46);
-            this.Controls.Add(this.label500db);
             this.Controls.Add(this.label52);
-            this.Controls.Add(this.label2kdb);
             this.Controls.Add(this.label50);
-            this.Controls.Add(this.label5kdb);
             this.Controls.Add(this.label48);
-            this.Controls.Add(this.label1kdb);
             this.Controls.Add(this.label47);
-            this.Controls.Add(this.label10kdb);
             this.Controls.Add(this.labelSum);
             this.Controls.Add(this.button29);
             this.Controls.Add(this.button30);
@@ -1074,6 +1089,8 @@
             this.Name = "Form1";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
+            this.panelCount.ResumeLayout(false);
+            this.panelCount.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -1172,6 +1189,7 @@
         private System.Windows.Forms.Label label100db;
         private System.Windows.Forms.Label label51;
         private System.Windows.Forms.Label label20kdb;
+        private System.Windows.Forms.Panel panelCount;
     }
 }
 
