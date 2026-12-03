@@ -40,37 +40,25 @@ namespace UjBolt
         }
     
 
-        private void label1_Click(object sender, EventArgs e)
-        {
 
-        }
 
-        private void label27_Click(object sender, EventArgs e)
-        {
-
-        }
         private int RoundToTen(int sum)
         {
-            if (sum.ToString()[sum.ToString().Length - 1] - '0' < 5)
-                sum = (sum / 10) * 10;
-
-            else
-                sum = ((sum + 9) / 10) * 10;
-            return sum;
+            return ((int)Math.Round(sum/ 10.0)) * 10;
         }
-        private Dictionary<int,int> SplitNum(int sum)
+        private KeyValuePair<int,int>[] SplitNum(int sum)
         {
-            Dictionary<int, int> numsAndQty = new Dictionary<int, int>() { [20000] = 0, [10000] = 0, [2000] = 0, [2000] = 0, [1000] = 0, [500] = 0, [100] = 0};
+            Dictionary<int, int> numsAndQty = new Dictionary<int, int>() { [20000] = 0, [10000] = 0, [5000] = 0, [2000] = 0, [1000] = 0, [500] = 0, [100] = 0};
 
-            foreach (KeyValuePair<int, int> num in numsAndQty)
+            foreach (KeyValuePair<int, int> num in numsAndQty.ToArray())
             {
-                while (sum > num.Key)
+                while (sum >= num.Key)
                 {
                     sum -= num.Key;
                     numsAndQty[num.Key]++;
                 }
             }
-            return numsAndQty;
+            return numsAndQty.ToArray();
         }
         private void ButtonPay_Click(object sender, EventArgs e)
         {
@@ -80,10 +68,15 @@ namespace UjBolt
                 sum += int.Parse(item.ar.Text.Split(' ')[0]) * int.Parse(item.db.Text.Split(' ')[0]);
             }
             labelSum.Text = $"Sum: {sum.ToString()} Ft";
-            RoundToTen(sum);
+            sum = RoundToTen(sum);
+            Console.WriteLine(sum);
+            KeyValuePair<int,int>[] data = SplitNum(sum);
+            Label[] qtys = panelCount.Controls.OfType<Label>().OrderBy(b => b.TabIndex).ToArray(); 
+            for(int i = 0; i < qtys.Length; i++)
+            {
+                qtys[i].Text = $"{data[i].Value} db";
+            }
             
-            SplitNum(sum);
-
         }
 
         private void Plus(object sender, EventArgs e)
