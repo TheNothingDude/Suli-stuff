@@ -1,0 +1,10 @@
+H:\c#\FormsList\FormsList\bin\Debug\FormsList.exe.config
+H:\c#\FormsList\FormsList\bin\Debug\FormsList.exe
+H:\c#\FormsList\FormsList\bin\Debug\FormsList.pdb
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.csproj.AssemblyReference.cache
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.Form1.resources
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.Properties.Resources.resources
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.csproj.GenerateResource.cache
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.csproj.CoreCompileInputs.cache
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.exe
+H:\c#\FormsList\FormsList\obj\Debug\FormsList.pdb
