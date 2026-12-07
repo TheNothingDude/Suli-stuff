@@ -76,6 +76,11 @@ unit test => integration test => E2E
     </tr>
 </table>
 
+
+# Icecream cone anti pattern
+ - lassu visszajelzes
+ - draga karbantartas
+ - nahezen behatarolhato hibak
 ```text
            / \
           /   \
@@ -86,10 +91,6 @@ unit test => integration test => E2E
      /     E2E     \
     /---------------\
 ```
-# Icecream cone anti pattern
- - lassu visszajelzes
- - draga karbantartas
- - nahezen behatarolhato hibak
 
 ```mermaid
 flowchart LR
