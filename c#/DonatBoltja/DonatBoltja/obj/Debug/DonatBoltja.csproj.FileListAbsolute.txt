@@ -1,0 +1,11 @@
+H:\c#\DonatBoltja\DonatBoltja\bin\Debug\DonatBoltja.exe.config
+H:\c#\DonatBoltja\DonatBoltja\bin\Debug\DonatBoltja.exe
+H:\c#\DonatBoltja\DonatBoltja\bin\Debug\DonatBoltja.pdb
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.csproj.AssemblyReference.cache
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.Properties.Resources.resources
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.Termek.resources
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.csproj.GenerateResource.cache
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.csproj.CoreCompileInputs.cache
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.exe
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.pdb
+H:\c#\DonatBoltja\DonatBoltja\obj\Debug\DonatBoltja.Form1.resources
