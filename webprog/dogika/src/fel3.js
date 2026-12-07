@@ -15,8 +15,8 @@ class KlubtagUdvozlo {
   doStuff = () => {
     if (
       document.getElementById("becenev").value == "" ||
-      document.getElementById("kor").innerText > 0 ||
-      document.getElementById("kor").innerText < 121
+      document.getElementById("kor").value < 0 ||
+      document.getElementById("kor").value > 121
     ) {
       console.log("rossz bemenet");
       return;
