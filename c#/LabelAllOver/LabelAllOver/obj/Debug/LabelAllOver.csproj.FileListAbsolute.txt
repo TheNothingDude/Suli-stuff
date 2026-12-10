@@ -1,0 +1,10 @@
+H:\c#\LabelAllOver\LabelAllOver\bin\Debug\LabelAllOver.exe.config
+H:\c#\LabelAllOver\LabelAllOver\bin\Debug\LabelAllOver.exe
+H:\c#\LabelAllOver\LabelAllOver\bin\Debug\LabelAllOver.pdb
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.csproj.AssemblyReference.cache
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.Form1.resources
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.Properties.Resources.resources
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.csproj.GenerateResource.cache
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.csproj.CoreCompileInputs.cache
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.exe
+H:\c#\LabelAllOver\LabelAllOver\obj\Debug\LabelAllOver.pdb

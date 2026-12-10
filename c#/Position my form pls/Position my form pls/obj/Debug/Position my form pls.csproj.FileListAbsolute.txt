@@ -1,0 +1,10 @@
+H:\c#\Position my form pls\Position my form pls\bin\Debug\Position my form pls.exe.config
+H:\c#\Position my form pls\Position my form pls\bin\Debug\Position my form pls.exe
+H:\c#\Position my form pls\Position my form pls\bin\Debug\Position my form pls.pdb
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position my form pls.csproj.AssemblyReference.cache
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position_my_form_pls.Form1.resources
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position_my_form_pls.Properties.Resources.resources
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position my form pls.csproj.GenerateResource.cache
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position my form pls.csproj.CoreCompileInputs.cache
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position my form pls.exe
+H:\c#\Position my form pls\Position my form pls\obj\Debug\Position my form pls.pdb

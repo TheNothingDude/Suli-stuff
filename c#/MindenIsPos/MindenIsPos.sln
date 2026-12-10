@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MindenIsPos", "MindenIsPos\MindenIsPos.csproj", "{BCE54136-BAC9-463F-9EE8-9B0B9DB1885A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BCE54136-BAC9-463F-9EE8-9B0B9DB1885A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCE54136-BAC9-463F-9EE8-9B0B9DB1885A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCE54136-BAC9-463F-9EE8-9B0B9DB1885A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCE54136-BAC9-463F-9EE8-9B0B9DB1885A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C630E451-6CA9-4743-88B1-3DFDE6847EF5}
+	EndGlobalSection
+EndGlobal

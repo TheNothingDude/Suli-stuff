@@ -1,0 +1,10 @@
+H:\c#\MindenIsPos\MindenIsPos\bin\Debug\MindenIsPos.exe.config
+H:\c#\MindenIsPos\MindenIsPos\bin\Debug\MindenIsPos.exe
+H:\c#\MindenIsPos\MindenIsPos\bin\Debug\MindenIsPos.pdb
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.csproj.AssemblyReference.cache
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.Form1.resources
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.Properties.Resources.resources
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.csproj.GenerateResource.cache
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.csproj.CoreCompileInputs.cache
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.exe
+H:\c#\MindenIsPos\MindenIsPos\obj\Debug\MindenIsPos.pdb
