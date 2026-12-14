@@ -39,13 +39,14 @@
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
+            this.btnRight = new System.Windows.Forms.Button();
+            this.btnLeft = new System.Windows.Forms.Button();
             this.button6 = new System.Windows.Forms.Button();
             this.button7 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
             this.button9 = new System.Windows.Forms.Button();
             this.panel3 = new System.Windows.Forms.Panel();
+            this.button4 = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
@@ -79,7 +80,7 @@
             this.buttonSizeUp.Name = "buttonSizeUp";
             this.buttonSizeUp.Size = new System.Drawing.Size(91, 39);
             this.buttonSizeUp.TabIndex = 2;
-            this.buttonSizeUp.Text = "button1";
+            this.buttonSizeUp.Text = "Novel";
             this.buttonSizeUp.UseVisualStyleBackColor = true;
             this.buttonSizeUp.Click += new System.EventHandler(this.buttonSizeUp_Click);
             // 
@@ -129,15 +130,15 @@
             this.buttonOpUp.Name = "buttonOpUp";
             this.buttonOpUp.Size = new System.Drawing.Size(91, 39);
             this.buttonOpUp.TabIndex = 4;
-            this.buttonOpUp.Text = "button4";
+            this.buttonOpUp.Text = "Novel";
             this.buttonOpUp.UseVisualStyleBackColor = true;
             this.buttonOpUp.Click += new System.EventHandler(this.buttonOpUp_Click);
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(235, 26);
+            this.button1.Location = new System.Drawing.Point(214, 26);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(94, 37);
+            this.button1.Size = new System.Drawing.Size(139, 37);
             this.button1.TabIndex = 2;
             this.button1.Text = "Fel Teljesen";
             this.button1.UseVisualStyleBackColor = true;
@@ -163,25 +164,25 @@
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.MoveBox);
             // 
-            // button4
+            // btnRight
             // 
-            this.button4.Location = new System.Drawing.Point(339, 112);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(98, 37);
-            this.button4.TabIndex = 5;
-            this.button4.Text = "Jobbra";
-            this.button4.UseVisualStyleBackColor = true;
-            this.button4.Click += new System.EventHandler(this.MoveBox);
+            this.btnRight.Location = new System.Drawing.Point(339, 112);
+            this.btnRight.Name = "btnRight";
+            this.btnRight.Size = new System.Drawing.Size(98, 37);
+            this.btnRight.TabIndex = 5;
+            this.btnRight.Text = "Jobbra";
+            this.btnRight.UseVisualStyleBackColor = true;
+            this.btnRight.Click += new System.EventHandler(this.MoveBox);
             // 
-            // button5
+            // btnLeft
             // 
-            this.button5.Location = new System.Drawing.Point(131, 112);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(98, 37);
-            this.button5.TabIndex = 6;
-            this.button5.Text = "Balra";
-            this.button5.UseVisualStyleBackColor = true;
-            this.button5.Click += new System.EventHandler(this.MoveBox);
+            this.btnLeft.Location = new System.Drawing.Point(131, 112);
+            this.btnLeft.Name = "btnLeft";
+            this.btnLeft.Size = new System.Drawing.Size(98, 37);
+            this.btnLeft.TabIndex = 6;
+            this.btnLeft.Text = "Balra";
+            this.btnLeft.UseVisualStyleBackColor = true;
+            this.btnLeft.Click += new System.EventHandler(this.MoveBox);
             // 
             // button6
             // 
@@ -195,9 +196,9 @@
             // 
             // button7
             // 
-            this.button7.Location = new System.Drawing.Point(235, 198);
+            this.button7.Location = new System.Drawing.Point(212, 198);
             this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(98, 37);
+            this.button7.Size = new System.Drawing.Size(141, 37);
             this.button7.TabIndex = 8;
             this.button7.Text = "Le Teljesen";
             this.button7.UseVisualStyleBackColor = true;
@@ -205,9 +206,9 @@
             // 
             // button8
             // 
-            this.button8.Location = new System.Drawing.Point(27, 112);
+            this.button8.Location = new System.Drawing.Point(27, 97);
             this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(98, 37);
+            this.button8.Size = new System.Drawing.Size(98, 63);
             this.button8.TabIndex = 9;
             this.button8.Text = "Balra Teljesen";
             this.button8.UseVisualStyleBackColor = true;
@@ -215,9 +216,9 @@
             // 
             // button9
             // 
-            this.button9.Location = new System.Drawing.Point(443, 112);
+            this.button9.Location = new System.Drawing.Point(443, 101);
             this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(98, 37);
+            this.button9.Size = new System.Drawing.Size(98, 59);
             this.button9.TabIndex = 10;
             this.button9.Text = "Jobbra Teljesen";
             this.button9.UseVisualStyleBackColor = true;
@@ -231,19 +232,30 @@
             this.panel3.Controls.Add(this.button8);
             this.panel3.Controls.Add(this.button3);
             this.panel3.Controls.Add(this.button7);
-            this.panel3.Controls.Add(this.button4);
+            this.panel3.Controls.Add(this.btnRight);
             this.panel3.Controls.Add(this.button6);
-            this.panel3.Controls.Add(this.button5);
+            this.panel3.Controls.Add(this.btnLeft);
             this.panel3.Location = new System.Drawing.Point(7, 108);
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(545, 258);
             this.panel3.TabIndex = 11;
+            // 
+            // button4
+            // 
+            this.button4.Location = new System.Drawing.Point(711, 246);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(115, 54);
+            this.button4.TabIndex = 12;
+            this.button4.Text = "button4";
+            this.button4.UseVisualStyleBackColor = true;
+            this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(932, 581);
+            this.Controls.Add(this.button4);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
@@ -273,13 +285,14 @@
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button5;
+        private System.Windows.Forms.Button btnRight;
+        private System.Windows.Forms.Button btnLeft;
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Button button7;
         private System.Windows.Forms.Button button8;
         private System.Windows.Forms.Button button9;
         private System.Windows.Forms.Panel panel3;
+        private System.Windows.Forms.Button button4;
     }
 }
 

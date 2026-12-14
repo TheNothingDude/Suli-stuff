@@ -6,6 +6,7 @@ using System.Data;
 using System.Drawing;
 using System.Linq;
 using System.Net.Http.Headers;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -71,12 +72,10 @@ namespace MindenIsPos
         }
         private void UpdateButtons()
         {
-            // Feltételezve, hogy a gombjaid neve: btnFel, btnLe, btnBal, btnJobb
-            // Ha az ablak a következő lépéssel kimenne, letiltjuk a gombot, különben engedélyezzük
             button2.Enabled = (this.Location.Y - MOVE >= 0);
             button6.Enabled = (this.Location.Y + MOVE <= Screen.PrimaryScreen.WorkingArea.Height - this.Height);
-            btnBal.Enabled = (this.Location.X - MOVE >= 0);
-            btnJobb.Enabled = (this.Location.X + MOVE <= Screen.PrimaryScreen.WorkingArea.Width - this.Width);
+            btnLeft.Enabled = (this.Location.X - MOVE >= 0);
+            btnRight.Enabled = (this.Location.X + MOVE <= Screen.PrimaryScreen.WorkingArea.Width - this.Width);
         }
         private void MoveBox(object sender, EventArgs e)
         {
@@ -85,16 +84,46 @@ namespace MindenIsPos
                 case "Kozep":
                     this.Location = new Point((Screen.PrimaryScreen.Bounds.Width - this.Width) / 2, 
                         (Screen.PrimaryScreen.Bounds.Height - this.Height) / 2);
+                    UpdateButtons();
                     break;
                 case "Fel":
-                    CheckButton((sender as Button));
                     Location = new Point(this.Location.X, this.Location.Y - MOVE);
+                    UpdateButtons();
                     break;
                 case "Le":
-                    CheckButton((sender as Button));
                     Location = new Point(this.Location.X, this.Location.Y + MOVE);
+                    UpdateButtons();
+                    break;
+                case "Fel Teljesen":
+                    Location = new Point(this.Location.X,0);
+                    UpdateButtons();
+                    break;
+                case "Le Teljesen":
+                    Location = new Point(this.Location.X, Screen.PrimaryScreen.WorkingArea.Height - this.Height);
+                    UpdateButtons();
+                    break;
+                case "Balra":
+                    Location = new Point(this.Location.X - MOVE, this.Location.Y);
+                    UpdateButtons();
+                    break;
+                case "Jobbra":
+                    Location = new Point(this.Location.X + MOVE, this.Location.Y);
+                    UpdateButtons();
+                    break;
+                case "Balra Teljesen":
+                    Location = new Point(0, this.Location.Y);
+                    UpdateButtons();
+                    break;
+                case "Jobbra Teljesen":
+                    Location = new Point(Screen.PrimaryScreen.WorkingArea.Width - this.Width, this.Location.Y);
+                    UpdateButtons();
                     break;
             }
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            
         }
     }
 }
