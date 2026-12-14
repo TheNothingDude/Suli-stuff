@@ -1,0 +1,10 @@
+H:\c#\Doga\Tomboles\Tomboles\bin\Debug\Tomboles.exe.config
+H:\c#\Doga\Tomboles\Tomboles\bin\Debug\Tomboles.exe
+H:\c#\Doga\Tomboles\Tomboles\bin\Debug\Tomboles.pdb
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.csproj.AssemblyReference.cache
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.Form1.resources
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.Properties.Resources.resources
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.csproj.GenerateResource.cache
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.csproj.CoreCompileInputs.cache
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.exe
+H:\c#\Doga\Tomboles\Tomboles\obj\Debug\Tomboles.pdb

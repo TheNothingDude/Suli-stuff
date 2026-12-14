@@ -1,0 +1,10 @@
+H:\c#\Doga\Hatvany\Hatvany\bin\Debug\Hatvany.exe.config
+H:\c#\Doga\Hatvany\Hatvany\bin\Debug\Hatvany.exe
+H:\c#\Doga\Hatvany\Hatvany\bin\Debug\Hatvany.pdb
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.csproj.AssemblyReference.cache
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.Form1.resources
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.Properties.Resources.resources
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.csproj.GenerateResource.cache
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.csproj.CoreCompileInputs.cache
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.exe
+H:\c#\Doga\Hatvany\Hatvany\obj\Debug\Hatvany.pdb
