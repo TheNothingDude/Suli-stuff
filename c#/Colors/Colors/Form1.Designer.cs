@@ -35,7 +35,6 @@
             labelRed = new Label();
             labelGreen = new Label();
             labelBlue = new Label();
-            hScrollBar1 = new HScrollBar();
             label1 = new Label();
             numericUpDown1 = new NumericUpDown();
             numericUpDown2 = new NumericUpDown();
@@ -43,6 +42,7 @@
             numericUpDownOp = new NumericUpDown();
             labelOp = new Label();
             hScrollBarOp = new HScrollBar();
+            vScrollBar1 = new VScrollBar();
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown2).BeginInit();
             ((System.ComponentModel.ISupportInitialize)numericUpDown3).BeginInit();
@@ -115,18 +115,6 @@
             labelBlue.TabIndex = 6;
             labelBlue.Text = "Blue";
             // 
-            // hScrollBar1
-            // 
-            hScrollBar1.LargeChange = 1;
-            hScrollBar1.Location = new Point(500, 75);
-            hScrollBar1.Maximum = 300;
-            hScrollBar1.Minimum = 10;
-            hScrollBar1.Name = "hScrollBar1";
-            hScrollBar1.Size = new Size(109, 24);
-            hScrollBar1.TabIndex = 7;
-            hScrollBar1.Value = 10;
-            hScrollBar1.ValueChanged += ChangeSize;
-            // 
             // label1
             // 
             label1.AutoSize = true;
@@ -196,11 +184,24 @@
             hScrollBarOp.Value = 255;
             hScrollBarOp.ValueChanged += hScrollBarBlue_ValueChanged;
             // 
+            // vScrollBar1
+            // 
+            vScrollBar1.LargeChange = 1;
+            vScrollBar1.Location = new Point(533, 78);
+            vScrollBar1.Maximum = -10;
+            vScrollBar1.Minimum = -300;
+            vScrollBar1.Name = "vScrollBar1";
+            vScrollBar1.Size = new Size(21, 218);
+            vScrollBar1.TabIndex = 15;
+            vScrollBar1.Value = -10;
+            vScrollBar1.ValueChanged += ChangeSize;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(11F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(708, 455);
+            Controls.Add(vScrollBar1);
             Controls.Add(numericUpDownOp);
             Controls.Add(labelOp);
             Controls.Add(hScrollBarOp);
@@ -208,7 +209,6 @@
             Controls.Add(numericUpDown2);
             Controls.Add(numericUpDown1);
             Controls.Add(label1);
-            Controls.Add(hScrollBar1);
             Controls.Add(labelBlue);
             Controls.Add(labelGreen);
             Controls.Add(labelRed);
@@ -237,7 +237,6 @@
         private Label labelRed;
         private Label labelGreen;
         private Label labelBlue;
-        private HScrollBar hScrollBar1;
         private Label label1;
         private NumericUpDown numericUpDown1;
         private NumericUpDown numericUpDown2;
@@ -245,5 +244,6 @@
         private NumericUpDown numericUpDownOp;
         private Label labelOp;
         private HScrollBar hScrollBarOp;
+        private VScrollBar vScrollBar1;
     }
 }

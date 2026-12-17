@@ -11,7 +11,7 @@ namespace Colors
             numericUpDown2.Value = hScrollBarGreen.Value;
             numericUpDown3.Value = hScrollBarBlue.Value;
             labelColor.Size = new Size(150, 150);
-            hScrollBar1.Value = 150;
+            vScrollBar1.Value = -150;
         }
 
         private void hScrollBarBlue_ValueChanged(object sender, EventArgs e)
@@ -26,7 +26,7 @@ namespace Colors
 
         private void ChangeSize(object sender, EventArgs e)
         {
-            labelColor.Size = new Size(hScrollBar1.Value, hScrollBar1.Value);
+            labelColor.Size = new Size(Math.Abs(vScrollBar1.Value), Math.Abs(vScrollBar1.Value));
         }
         private void ValueChanged(object sender, EventArgs e)
         {
